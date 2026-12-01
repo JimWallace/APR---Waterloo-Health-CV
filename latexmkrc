@@ -5,3 +5,6 @@
 ensure_path('TEXINPUTS', './template//');
 # Compile with LuaLaTeX (the template needs it for tagged, accessible PDF).
 $pdf_mode = 4;
+# The APR packet (cover letter, CV, appendix PDFs, PDF tagging) already takes the
+# default five LuaLaTeX passes to settle; a page added mid-build needs a sixth.
+$max_repeat = 10;

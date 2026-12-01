@@ -89,7 +89,7 @@ funders:
   # and other universities').
   - name: University of Waterloo
     sector: university
-    agency: ["UW", "UW CIHR RIF", "UW HSS SSHRC", "UW Hallman URA", "UW Trailblazer", "UW IRPG-EU", "UW Arts Antagonism and Intimidation in Academia Seed Grant", "Games Institute", "Global Futures", "Propel CDPI", "UW/SSHRC Explore Grant", "UW CRE-MSD Seed Grant"]
+    agency: ["UW", "UW CIHR RIF", "UW HSS SSHRC", "UW Hallman URA", "UW Trailblazer", "UW IRPG-EU", "UW Arts Antagonism and Intimidation in Academia Seed Grant", "Games Institute", "Global Futures", "Propel CDPI", "UW/SSHRC Explore Grant", "UW CRE-MSD Seed Grant", "UW Teaching Innovation Incubator"]
   - name: City University of Hong Kong
     sector: university
     agency: ["CityUHK"]
