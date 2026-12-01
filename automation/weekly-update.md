@@ -75,13 +75,16 @@ c. **Outlook** — with the Microsoft 365 connector, search Jim's mail since the
      once the nomination has been submitted.
    - Grant applications: `ResearchNet`, `compliance review`, `application submitted`,
      `submitted the complete application`, `thank you for applying`, `your application`,
-     `application received`, `letter of intent`, `notice of intent`, `full application`,
-     `invited to submit`, `cover sheet`, and decisions (`notice of decision`, `funding
-     decision`, `notice of award`, `results`, `extension`). Applications reach Jim through
+     `application received`, `letter of intent`, `notice of intent`, `NOI`, `LOI`,
+     `full application`, `invited to submit`, `cover sheet`, internal programs by name
+     (`CFI`, `JELF`, `Teaching Innovation Incubator`, `TII`), and decisions (`notice of
+     decision`, `funding decision`, `notice of award`, `results`, `extension`). Applications reach Jim through
      the agencies, the University's research offices (`uwcihr@`, `uwsshrc@`, `uwnserc@`,
      `mitacs@`), foundations, companies and form receipts, and he is often a co-applicant on
-     someone else's team: those count too. (In 2025–26 they included CIHR, SSHRC, NSERC
-     CREATE and RTI, NFRF, Mitacs, ALS Canada–Brain Canada, Breast Cancer Canada,
+     someone else's team: those count too, including a lead applicant's note to the team
+     that it went in ("NOI sent in", 2026-11-30). Jim's own "I'm submitting …" mail is
+     not a submission; when its deadline has passed, ask him in the PR whether it went in.
+     (In 2025–26 they included CIHR, SSHRC, NSERC CREATE and RTI, NFRF, Mitacs, ALS Canada–Brain Canada, Breast Cancer Canada,
      Digital Science, Google, Microsoft Research and Anthropic.)
      `grants.bib` is the record of **every** application Jim makes, funded or not, and the
      ground truth for his reporting (`CLAUDE.md` → Grants). Keep it complete:
