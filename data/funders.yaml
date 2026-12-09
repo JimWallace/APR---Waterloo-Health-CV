@@ -66,7 +66,7 @@ funders:
   # Industry and industry-partnership programs.
   - name: Mitacs
     sector: industry
-    agency: ["MITACS", "MITACS BSI", "MITACS Globalink"]
+    agency: ["Mitacs", "Mitacs BSI", "Mitacs Globalink"]
   - name: Ontario Centres of Excellence
     sector: industry
     agency: ["OCE MSc PoP"]
