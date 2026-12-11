@@ -77,12 +77,12 @@ c. **Outlook** — with the Microsoft 365 connector, search Jim's mail since the
         RESEARCH ETHICS APPROVALS in `main.tex` (inside `\ifAPR`, APR version only; never
         the public CV), newest first, copying its neighbours: the title in `\emph{}` as the
         email gives it, `REB \#N`, "full-board review" when the email or Kuali says so,
-        "(principal investigator X; co-investigator)" when the PI is not Jim, "cleared
+        "(principal investigator X; co-investigator)" when the PI is not Jim, "approved
         <Month YYYY>" from the email's date, and `\hlboth[YYYY]{teaching}{research}`.
         The trainee names come from Jim only: put `Trainee: [?]` and ask in the PR
         ("Which trainees worked on REB #N?"), label `needs-review`.
      2. **Renewed, Amendment, Amended** on a protocol Jim leads: raise the matching count in
-        the section's last line ("Also cleared in 2025--2026 on protocols I lead: 3
+        the section's last line ("Also approved in 2025--2026 on protocols I lead: 3
         renewals and 9 amendments") and widen its years to the review period. These count
         only Jim's own protocols.
      3. Cite each as, for example, "Kuali REB notification, Initial #48303, 2026-08-04" in
