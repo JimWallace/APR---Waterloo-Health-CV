@@ -1,0 +1,286 @@
+{
+ "indexed": {
+  "date-parts": [
+   [
+    2026,
+    12,
+    17
+   ]
+  ],
+  "date-time": "2026-12-17T22:11:20Z",
+  "timestamp": 1797545480300,
+  "version": "4.11.3"
+ },
+ "reference-count": 79,
+ "publisher": "Association for Computing Machinery (ACM)",
+ "issue": "1",
+ "license": [
+  {
+   "start": {
+    "date-parts": [
+     [
+      2026,
+      12,
+      17
+     ]
+    ],
+    "date-time": "2026-12-17T00:00:00Z",
+    "timestamp": 1797465600000
+   },
+   "content-version": "vor",
+   "delay-in-days": 0,
+   "URL": "https://creativecommons.org/licenses/by/4.0/legalcode"
+  }
+ ],
+ "content-domain": {
+  "domain": [
+   "dl.acm.org"
+  ],
+  "crossmark-restriction": true
+ },
+ "short-container-title": [
+  "Proc. ACM Hum.-Comput. Interact."
+ ],
+ "published-print": {
+  "date-parts": [
+   [
+    2026,
+    12,
+    17
+   ]
+  ]
+ },
+ "abstract": "<jats:p>Many older adults wish to continue living in their own homes, where adult children often provide essential social support. Phatic interactions — those low in information content — can create a sense of togetherness. However, feeling connected is not the same as being supported: in informal caregiving, parents weigh what they need against the worry it would cause their children, while children want information their parents may find intrusive. We developed four design concepts for keeping older parents and their family connected. We then discussed them with two Expert by Experience advisors and hosted a design workshop with older adults and adult children to provoke thoughts and discussions around requirements for designing communication technologies that foster aging in place. We show that phatic communication can facilitate social support, and derive design considerations for low-burden exchanges that balance the independence of aging parents against the awareness their children seek. We further point to emotion self-tracking for self-reflection and shared awareness, and reflect on the role of our design concepts in stimulating discussions and provoking thoughts in our participants.</jats:p>",
+ "DOI": "10.1145/3859422",
+ "type": "journal-article",
+ "created": {
+  "date-parts": [
+   [
+    2026,
+    12,
+    17
+   ]
+  ],
+  "date-time": "2026-12-17T21:55:20Z",
+  "timestamp": 1797544520000
+ },
+ "page": "1-34",
+ "update-policy": "https://doi.org/10.1145/crossmark-policy",
+ "source": "Crossref",
+ "is-referenced-by-count": 0,
+ "title": [
+  "\"I'm Awake. I'm Alive. I'm Breathing.\": How Phatic Communication and Emotion Self-Tracking Can Facilitate Social Support between Aging Parents and Adult Children"
+ ],
+ "prefix": "10.1145",
+ "volume": "11",
+ "author": [
+  {
+   "given": "Leila",
+   "family": "Homaeian",
+   "sequence": "first",
+   "affiliation": [
+    {
+     "name": "University of Waterloo, Waterloo, ON, Canada"
+    }
+   ],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "ORCID": "https://orcid.org/0009-0006-4924-5780",
+   "authenticated-orcid": false,
+   "given": "Zixi Christina",
+   "family": "Li",
+   "sequence": "additional",
+   "affiliation": [
+    {
+     "name": "University of Waterloo, Waterloo, ON, Canada"
+    }
+   ],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "ORCID": "https://orcid.org/0009-0003-9059-4622",
+   "authenticated-orcid": false,
+   "given": "Michelle",
+   "family": "Ma",
+   "sequence": "additional",
+   "affiliation": [
+    {
+     "name": "University of Waterloo, Waterloo, ON, Canada"
+    }
+   ],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "ORCID": "https://orcid.org/0000-0002-9642-9666",
+   "authenticated-orcid": false,
+   "given": "Keiko",
+   "family": "Katsuragawa",
+   "sequence": "additional",
+   "affiliation": [
+    {
+     "name": "National Research Council Canada, Waterloo, ON, Canada and University of Waterloo, Waterloo, ON, Canada"
+    }
+   ],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "ORCID": "https://orcid.org/0000-0002-5162-0256",
+   "authenticated-orcid": false,
+   "given": "James R.",
+   "family": "Wallace",
+   "sequence": "additional",
+   "affiliation": [
+    {
+     "name": "University of Waterloo, Waterloo, ON, Canada"
+    }
+   ],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  }
+ ],
+ "member": "320",
+ "published-online": {
+  "date-parts": [
+   [
+    2026,
+    12,
+    17
+   ]
+  ]
+ },
+ "container-title": [
+  "Proceedings of the ACM on Human-Computer Interaction"
+ ],
+ "original-title": [],
+ "language": "en",
+ "link": [
+  {
+   "URL": "https://dl.acm.org/doi/pdf/10.1145/3859422",
+   "content-type": "unspecified",
+   "content-version": "vor",
+   "intended-application": "similarity-checking"
+  }
+ ],
+ "deposited": {
+  "date-parts": [
+   [
+    2026,
+    12,
+    17
+   ]
+  ],
+  "date-time": "2026-12-17T21:58:26Z",
+  "timestamp": 1797544706000
+ },
+ "score": 1,
+ "resource": {
+  "primary": {
+   "URL": "https://dl.acm.org/doi/10.1145/3859422"
+  }
+ },
+ "subtitle": [],
+ "short-title": [],
+ "issued": {
+  "date-parts": [
+   [
+    2026,
+    12,
+    17
+   ]
+  ]
+ },
+ "references-count": 79,
+ "journal-issue": {
+  "issue": "1",
+  "published-print": {
+   "date-parts": [
+    [
+     2026,
+     12,
+     17
+    ]
+   ]
+  }
+ },
+ "alternative-id": [
+  "10.1145/3859422"
+ ],
+ "URL": "https://doi.org/10.1145/3859422",
+ "relation": {},
+ "ISSN": [
+  "2573-0142"
+ ],
+ "issn-type": [
+  {
+   "value": "2573-0142",
+   "type": "electronic"
+  }
+ ],
+ "subject": [],
+ "published": {
+  "date-parts": [
+   [
+    2026,
+    12,
+    17
+   ]
+  ]
+ },
+ "assertion": [
+  {
+   "value": "2026-03-31",
+   "order": 0,
+   "name": "received",
+   "label": "Received",
+   "group": {
+    "name": "publication_history",
+    "label": "Publication History"
+   }
+  },
+  {
+   "value": "2026-09-17",
+   "order": 2,
+   "name": "accepted",
+   "label": "Accepted",
+   "group": {
+    "name": "publication_history",
+    "label": "Publication History"
+   }
+  },
+  {
+   "value": "2026-12-17",
+   "order": 3,
+   "name": "published",
+   "label": "Published",
+   "group": {
+    "name": "publication_history",
+    "label": "Publication History"
+   }
+  }
+ ]
+}
