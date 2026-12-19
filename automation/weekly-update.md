@@ -66,7 +66,28 @@ c. **Outlook** — with the Microsoft 365 connector, search Jim's mail since the
      message. Cite the public event page (cs.uwaterloo.ca/events/…) in the change table, not
      the email. A student not on the roster is a question ("Is X your trainee?"); a listing
      naming Jim as reader or committee member is not his presentation, so skip it.
-   - Session chair, moderator, discussant: `session chair`, `chair a session`, `moderator`.
+   - Research ethics clearances (Jim, 2026-12-11): every University of Waterloo REB
+     decision arrives from Kuali (`no-reply@kuali.co`, "Kuali Notifications"). Search the
+     window with that sender and `"may proceed as described"`; the subject names the kind
+     and protocol: "Research Ethics – Initial #48303 may proceed as described in the
+     protocol/ethics application" (also `Renewed`, `Amendment`, `Amended`). Ignore
+     "Application Revisions Required" and other non-decisions.
+     1. **Initial**, on a protocol Jim leads or where he is on the team (the email is
+        addressed to "<PI> and other members of the research team"): add a `\cvitem` to
+        RESEARCH ETHICS APPROVALS in `main.tex` (inside `\ifAPR`, APR version only; never
+        the public CV), newest first, copying its neighbours: the title in `\emph{}` as the
+        email gives it, `REB \#N`, "full-board review" when the email or Kuali says so,
+        "(principal investigator X; co-investigator)" when the PI is not Jim, "approved
+        <Month YYYY>" from the email's date, and `\hlboth[YYYY]{teaching}{research}`.
+        The trainee names come from Jim only: put `Trainee: [?]` and ask in the PR
+        ("Which trainees worked on REB #N?"), label `needs-review`.
+     2. **Renewed, Amendment, Amended** on a protocol Jim leads: raise the matching count in
+        the section's last line ("Also approved in 2025--2026 on protocols I lead: 3
+        renewals and 9 amendments") and widen its years to the review period. These count
+        only Jim's own protocols.
+     3. Cite each as, for example, "Kuali REB notification, Initial #48303, 2026-08-04" in
+        the change table. No email text, reviewer comments or participant details. When
+        the review period moves, ask Jim in the PR whether to start a new list.
    - Trainee scholarships and awards: `scholarship`, `OGS`, `CGS`, `Vanier`, `award`, with
      the names in `supervision.bib`. Only an award letter (or the student forwarding it)
      counts, not an application. Scholarships go in the student's `note`; prizes are
